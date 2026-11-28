@@ -1,8 +1,8 @@
-# PortPulse
+# Port Scanner Tool
 
 A simple, fast, multi-threaded TCP port scanner written in Python.
 
-PortPulse scans common ports on a target host and shows which ports are open, along with the service name and banner (if available).
+Port Scanner scans common ports on a target host and shows which ports are open, along with the service name and banner (if available).
 
 > Use only on your own system / network, or on a system where you have explicit permission.
 
@@ -29,7 +29,7 @@ PortPulse scans common ports on a target host and shows which ports are open, al
 
 ```bash
 git clone https://github.com/your-username/PortPulse.git
-cd PortPulse
+cd port_scanner_tool
 ```
 
 ---
@@ -37,7 +37,7 @@ cd PortPulse
 ## Usage
 
 ```bash
-python portpulse.py
+python port_scanner_tool.py
 ```
 
 You will be asked for:
