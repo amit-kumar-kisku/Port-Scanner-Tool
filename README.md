@@ -28,8 +28,8 @@ Port Scanner scans common ports on a target host and shows which ports are open,
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/port_scanner_tool.git
-cd port_scanner_tool
+git clone https://github.com/amit-kumar-kisku/Port-Scanner-Tool.git
+cd Port-Scanner-Tool
 ```
 
 ---
