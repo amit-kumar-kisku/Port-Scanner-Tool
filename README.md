@@ -28,7 +28,7 @@ Port Scanner scans common ports on a target host and shows which ports are open,
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/PortPulse.git
+git clone https://github.com/your-username/port_scanner_tool.git
 cd port_scanner_tool
 ```
 
